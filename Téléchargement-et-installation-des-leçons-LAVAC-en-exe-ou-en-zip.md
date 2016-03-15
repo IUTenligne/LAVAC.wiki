@@ -1,6 +1,4 @@
-#Téléchargement et installation des leçons LAVAC en exe ou en zip
-
-Téléchargement et installation sont automatisés. En cas de problème ou pour mieux comprendre, lisez le document suivant :
+Le téléchargement et l'installation sont automatisés. En cas de problème ou pour mieux comprendre, lisez le document suivant :
 
 Choisissez la leçon à télécharger sur le site et cliquez sur son nom. Enregistrez-là de préférence dans ce répertoire (C:\LAVAC\Leçons téléchargées)
 
