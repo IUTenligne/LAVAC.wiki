@@ -9,8 +9,9 @@ Au cas où vous utilisez un ordinateur dans un Centre de Ressources qui n'autori
 
 
 ###1- Cas d'un exe :
-	Lorsque vous cliquez sur le fichier de votre leçon en exe, celle-ci se dézippe automatiquement et l'utilitaire Lavac s'ouvre. La leçon s'est dézippée dans un répertoire temporaire de C:\Windows avec le vrai titre de la leçon (et non celui du zip). Le Lavac vous demande alors si vous voulez copier la leçon sous C. En répondant "Oui", vous copierez la leçon, mais compressée. Cliquer sur "Non" pour avoir le son non compressé et sur le bouton" Décompresser"(choisir PCM, 22050 Hz,16 bits mono), pour retrouver la leçon telle qu'elle a été créée avec des images et du son de qualité.Une fois installée, elle se trouvera dans C:\LAVAC\LECONS.
-	En ouvrant le Lavac Runtime, vous trouverez votre nouvelle leçon dans la liste des leçons . 
+
+Lorsque vous cliquez sur le fichier de votre leçon en exe, celle-ci se dézippe automatiquement et l'utilitaire Lavac s'ouvre. La leçon s'est dézippée dans un répertoire temporaire de C:\Windows avec le vrai titre de la leçon (et non celui du zip). Le Lavac vous demande alors si vous voulez copier la leçon sous C. En répondant "Oui", vous copierez la leçon, mais compressée. Cliquer sur "Non" pour avoir le son non compressé et sur le bouton" Décompresser"(choisir PCM, 22050 Hz,16 bits mono), pour retrouver la leçon telle qu'elle a été créée avec des images et du son de qualité.Une fois installée, elle se trouvera dans C:\LAVAC\LECONS.
+En ouvrant le Lavac Runtime, vous trouverez votre nouvelle leçon dans la liste des leçons . 
 
 ###2- Cas d'un zip :
 
